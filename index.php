@@ -6,6 +6,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>undangan perpisahan</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+}
+
+a {
+    text-decoration: none;
+    background: #34db6c;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+}
+
+th {
+    background: #3498db;
+    color: white;
+}
+
+th, td {
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+    </style>
 </head>
 <body>
     <h2>UNDANGAN HARI KELULUSAN SISWA&SISWI SMK RIYDHUL ULUM</h2>
@@ -48,5 +88,8 @@
         }
     ?>
     </table>
+
+    <p>🎓: Setiap pertemuan akan berakhir dengan perpisahan, namun kenangan akan tetap abadi. Terima kasih atas kebersamaan yang telah terjalin. Sampai jumpa di kesuksesan masing-masing.</p>
+    <h3>💫: Demikian brakhir sudah acara perpisahan ini. Besar harapan kami atas kehadiran Bapak/Ibu/Saudara/i untuk turut serta dalam momen perpisahan yang penuh makna ini. Atas perhatian dan kehadirannya, kami ucapkan terima kasih.</h3>
 </body>
 </html>
